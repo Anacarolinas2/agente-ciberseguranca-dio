@@ -1,0 +1,1 @@
+Registro de Habilidades do AgenteEste arquivo mapeia as skills disponíveis e define quando o agente deve acionar cada roteiro.SkillCaminhoQuando usarvulnerability-analysisskills/vulnerability-analysis/SKILL.mdSempre que o usuário pedir revisão de segurança, análise de código vulnerável, avaliação de risco em servidores ou orientação para mitigar falhas.
